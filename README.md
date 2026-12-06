@@ -12,7 +12,7 @@ I work mostly on the backend: APIs, data models, deployment and the infrastructu
 - **[Kavina](https://kavina.com.au)**: Co-founder and CTO of an automotive intelligence platform that helps consumers make informed vehicle purchasing decisions.
 - **[Reslift](https://reslift.io)**: An AI-powered platform for resume analysis and improvement.
 - **Freelance development**: Custom web software for small and medium-sized businesses.
-- **Open source**: Open Source Officer at the Adelaide University Computer Science Club, where I run weekly open-source meetups.
+- **Open source**: Open Source Officer at the Adelaide University Computer Science Club.
 
 ## Technical skills
 
